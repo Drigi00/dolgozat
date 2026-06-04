@@ -1,0 +1,105 @@
+body{
+padding: 0px;
+margin: 0px;
+font-family: Helvetica;
+font-size: 12px;
+background-color: rgb(154, 174, 190);
+
+}
+main{
+background-color: aquamarine;
+color: rgb(0, 0, 0);
+max-width: 1200px;
+max-width: 80%;
+margin: auto;
+display: grid;
+grid-template-columns: 1fr 6fr;
+grid-template-areas: "h h"
+                      "n n"
+                      "as ar"
+                      "f f"
+                            ;
+
+}
+header{
+grid-area: h;
+text-align: center;
+
+}
+
+aside{
+grid-area: as;
+padding: 5px;
+
+}
+
+
+article{
+grid-area: ar;
+padding: 5px;
+}
+h2{
+border: 1px solid gray;
+margin-top: 20px;
+}
+h3{
+font-style: italic;
+}
+
+article img{
+width: 100%;
+padding: 5px;
+border: 1px solid grey;
+
+}
+nav{
+grid-area: n;
+background-color: rgb(138, 138, 226);
+
+}
+nav li{
+list-style: none;
+text-align: center;
+margin-top: 5px;
+margin-bottom: 5px;
+margin-left: 10px;
+margin-right: 10px;
+
+
+}
+nav ul{
+display: grid;
+grid-template-columns: 1fr 1fr;
+}
+nav li:hover{
+background-color: green;
+}
+nav a{
+text-decoration: none;
+color: white;
+font-weight: bold;    
+}
+.keptarolo{
+display: grid;
+grid-template-columns: 1fr 1fr 1fr ;
+gap:15px;
+
+}
+footer{
+grid-area: f;
+text-align: center;
+
+}
+
+@media screen and (max-width:600px) {
+    main{
+        grid-template-columns: 1fr;
+        grid-template-areas: "h "
+                            "n "
+                            "as "
+                            "ar"
+                            "f "
+                            ;
+
+    }
+}
